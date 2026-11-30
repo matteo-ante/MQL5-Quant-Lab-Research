@@ -1,0 +1,14 @@
+*.mq5
+*.ex5
+*.set
+*.xlsx
+*.xls
+*.csv
+*.log
+*.ini
+*.cfg
+.env
+.env.*
+private/
+secrets/
+reports/raw/
