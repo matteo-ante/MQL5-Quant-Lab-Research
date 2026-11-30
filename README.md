@@ -33,7 +33,7 @@ A maintainer-supplied MetaTrader 5 Strategy Tester report for **2020–2026** pr
 
 ## Get involved today
 
-**[Start or join a discussion in Issues](../../issues)** — propose a test, flag a statistical concern, or describe your experience with MQL5 validation. Read [BACKTEST.md](BACKTEST.md), [TESTING.md](TESTING.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [ROADMAP.md](ROADMAP.md).
+**[Start or join a discussion in Issues](../../issues)** — propose a test, flag a statistical concern, or describe your experience with MQL5 validation. Read [STRATEGY_OVERVIEW.md](STRATEGY_OVERVIEW.md), [BACKTEST.md](BACKTEST.md), [TESTING.md](TESTING.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [ROADMAP.md](ROADMAP.md).
 
 We welcome constructive criticism **especially when a hypothesis would falsify the reported result**. Interested collaborators can introduce themselves in an issue. The maintainer may invite selected developers to a separate private code repository; submitting an issue does **not** imply source access.
 
