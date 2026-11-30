@@ -31,6 +31,10 @@ A maintainer-supplied MetaTrader 5 Strategy Tester report for **2020–2026** pr
 - **Risk research:** bootstrap/Monte Carlo drawdown, concentration and overlapping positions.
 - **Reproducibility:** comparison of full trade lists across independent, sanitized runs.
 
+## Hands-on contribution
+
+**Want to inspect and improve the actual MQL5 source?** See [COLLABORATION.md](COLLABORATION.md) and introduce yourself in [Issue #4](../../issues/4). Approved collaborators may receive access to a separate private source repository to work through branches and pull requests. Access is selective and source code is not publicly licensed.
+
 ## Get involved today
 
 **[Start or join a discussion in Issues](../../issues)** — propose a test, flag a statistical concern, or describe your experience with MQL5 validation. Read [STRATEGY_OVERVIEW.md](STRATEGY_OVERVIEW.md), [BACKTEST.md](BACKTEST.md), [TESTING.md](TESTING.md), [CONTRIBUTING.md](CONTRIBUTING.md) and [ROADMAP.md](ROADMAP.md).
